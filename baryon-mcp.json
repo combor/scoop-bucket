@@ -1,12 +1,12 @@
 {
-    "version": "0.7.4",
+    "version": "0.7.5",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/combor/baryon-mcp/releases/download/v0.7.4/baryon-mcp_0.7.4_windows_amd64.zip",
+            "url": "https://github.com/combor/baryon-mcp/releases/download/v0.7.5/baryon-mcp_0.7.5_windows_amd64.zip",
             "bin": [
                 "baryon-mcp.exe"
             ],
-            "hash": "cf94a533e571f1cc5b00eb1b99f4777c27c2b182930c1da06daabceec62d0409"
+            "hash": "0bf122d1103bfeab2e9428c36e5210353f5e4464558f87cbff7b354cf18ee34e"
         }
     },
     "homepage": "https://github.com/combor/baryon-mcp",
