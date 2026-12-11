@@ -1,12 +1,12 @@
 {
-    "version": "0.4.6",
+    "version": "0.4.7",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/combor/magnetowid/releases/download/v0.4.6/magnetowid_0.4.6_windows_amd64.zip",
+            "url": "https://github.com/combor/magnetowid/releases/download/v0.4.7/magnetowid_0.4.7_windows_amd64.zip",
             "bin": [
                 "magnetowid.exe"
             ],
-            "hash": "771e291dd05539d4bb47373a7cbd9d827abdbcf9eda9c1209670263017a07f2f"
+            "hash": "f11e59fce11dadad764c6e71dd4bc11089bacfa6218f6e35a76a94e9ad7e4fd9"
         }
     },
     "homepage": "https://github.com/combor/magnetowid",
