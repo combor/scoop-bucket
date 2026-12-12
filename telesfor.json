@@ -1,12 +1,12 @@
 {
-    "version": "0.3.11",
+    "version": "0.3.12",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/combor/telesfor/releases/download/v0.3.11/telesfor_0.3.11_windows_amd64.zip",
+            "url": "https://github.com/combor/telesfor/releases/download/v0.3.12/telesfor_0.3.12_windows_amd64.zip",
             "bin": [
                 "telesfor.exe"
             ],
-            "hash": "ba0fc59caefc3095ed102b8ca150dc3c6de397ddeaaa14a0762ff8bc900b4519"
+            "hash": "71e61d81de3fdb33b0497d25d34b9ac7017dc48493a3a3bd16f00b1681390d1a"
         }
     },
     "homepage": "https://github.com/combor/telesfor",
